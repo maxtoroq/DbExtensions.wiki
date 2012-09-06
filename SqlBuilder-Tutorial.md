@@ -305,7 +305,7 @@ public IEnumerable<Product> GetProducts(int? categoryId) {
       ._If(categoryId.HasValue, "p.CategoryID = {0}", categoryId);
 
    // this.connection is an instance of System.Data.Common.DbConnection
-   return this.connection.Map<Product>(query).ToList();      
+   return this.connection.Map<Product>(query);      
 }
 ```
 
