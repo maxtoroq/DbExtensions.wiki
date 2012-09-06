@@ -269,25 +269,32 @@ public SqlBuilder JOIN(string format, params object[] args) {
 
 As you can see implementing a clause can be as easy as writing one line of code, it all depends on the parameters you define and how much you need to analyze them to produce a format string. Alternatively, you can access the underlying `StringBuilder` directly to append text, through the `Buffer` property.
 
-## Mapping to objects with LINQ to SQL
-As stated in the design goals, getting and mapping data is beyond the scope of SqlBuilder, so to get data we need a data access component. Since SqlBuilder was inspired by LINQ to SQL's ExecuteQuery/ExecuteCommand methods, integrating with this ORM is very easy:
+## Mapping to objects with Entity Framework (DbContext)
+As stated in the design goals, getting and mapping data is beyond the scope of SqlBuilder, so to get data we need a data access component. SqlBuilder was inspired by LINQ to SQL's `ExecuteQuery` and `ExecuteCommand` methods. Entity Framework provides the same functionality with the `Database.SqlQuery` and `Database.ExecuteSqlCommand` methods:
 
 ```csharp
-public IEnumerable<Product> GetProducts(int? categoryId) {
+public class NorthwindContext : DbContext {
 
-   var query = SQL
-      .SELECT("ProductID, ProductName, UnitPrice")
-      .FROM("Products")
-      .WHERE()
-      ._If(categoryId.HasValue, "CategoryID = {0}", categoryId)
-      .ORDER_BY("ProductName");
+   public DbSet<Product> Products { get; set; }
 
-   // this.context is an instance of System.Data.Linq.DataContext
-   return this.context.ExecuteQuery<Product>(query.ToString(), query.ParameterValues.ToArray());
+   public NorthwindContext() 
+      : base("name=Northwind") { }
+
+   public IEnumerable<Product> GetProducts(int? categoryId) {
+
+      var query = SQL
+         .SELECT("ProductID, ProductName, UnitPrice")
+         .FROM("Products")
+         .WHERE()
+         ._If(categoryId.HasValue, "CategoryID = {0}", categoryId)
+         .ORDER_BY("ProductName");
+
+      return this.Database.SqlQuery<Product>(query.ToString(), query.ParameterValues.ToArray());
+   }
 }
 ```
 
-LINQ to SQL parses the query and maps columns to properties based on the column aliases used.
+Entity Framework maps columns to properties based on the column aliases used.
 
 ## Mapping to objects with DbExtensions
 
