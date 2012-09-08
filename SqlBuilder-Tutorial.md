@@ -1,4 +1,3 @@
-# SqlBuilder
 ## Overview
 SqlBuilder is a class designed to make dynamic SQL tasks easier. The top design goals are:
 
