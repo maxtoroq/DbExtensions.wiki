@@ -1,6 +1,6 @@
 ## Tutorials
 
-* [SqlBuilder Tutorial](SqlBuilder-Tutorial)
+* [SqlBuilder Tutorial](wiki/SqlBuilder-Tutorial)
 
 ## Reference
 
