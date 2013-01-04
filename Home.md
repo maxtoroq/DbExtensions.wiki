@@ -9,6 +9,8 @@
     * [3.9](http://dbextensions.sf.net/library/3.9/)
     * [3.8](http://dbextensions.sf.net/library/3.8/)
 
-## Contribute
-
-* [Donate](wiki/Donate)
+## Get involved
+- [Ask for help](http://sourceforge.net/p/dbextensions/discussion/)
+- [Report an issue](https://github.com/maxtoroq/DbExtensions/issues)
+- [Roadmap](wiki/Roadmap)
+- [Donate](wiki/Donate)
