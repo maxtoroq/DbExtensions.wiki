@@ -13,4 +13,4 @@
 - [Ask for help](http://sourceforge.net/p/dbextensions/discussion/)
 - [Report an issue](https://github.com/maxtoroq/DbExtensions/issues)
 - [Roadmap](wiki/Roadmap)
-- [Donate](wiki/Donate)
+- [$ Donate](wiki/Donate)
