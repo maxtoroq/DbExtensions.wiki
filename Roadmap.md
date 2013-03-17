@@ -1,3 +1,3 @@
-[_→ Suggest a feature_](http://sourceforge.net/p/dbextensions/discussion/create_topic/)
+[_→ Suggest a feature_](https://github.com/maxtoroq/DbExtensions/issues/new)
 
 - ~~Constructor mapping~~ _Done_
