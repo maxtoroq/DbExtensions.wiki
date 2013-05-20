@@ -11,9 +11,9 @@ SqlSet is constructed with a defining query, a database connection and optionall
 
 An alternative way to create an instance is using the Set extension method:
 
-´´´csharp
+```csharp
 SqlSet<Product> products = conn.Set<Product>(new SqlBuilder("SELECT * FROM Products")); 
-´´´
+```
 
 What makes SqlSet very easy to use is its LINQ inspired API:
 
