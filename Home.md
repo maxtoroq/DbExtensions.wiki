@@ -1,6 +1,7 @@
 ## Tutorials
 
 * [SqlBuilder Tutorial](wiki/SqlBuilder-Tutorial)
+* [SqlSet Tutorial](wiki/SqlSet-Tutorial)
 
 ## Reference
 
