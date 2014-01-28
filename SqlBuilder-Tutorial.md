@@ -191,7 +191,7 @@ WHERE CategoryID IN ({0}, {1}, {2})
 If there's a large portion of the query that is static, there's no need to convert everything to method calls, just pass it to the constructor and extend it from there:
 
 ```csharp
-var query = SQL.ctor(@"
+var query = new SqlBuilder(@"
     SELECT ProductID, ProductName
     FROM Products")
    .WHERE("CategoryID = {0}", 1);
