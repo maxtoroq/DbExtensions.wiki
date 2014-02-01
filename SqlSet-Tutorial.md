@@ -117,4 +117,4 @@ Unlike SqlBuilder, SqlSet is **immutable**. If a SqlSet method returns `SqlSet`,
 
 The previous example also shows how SqlSet can generate the appropiate SQL, depending on the database connection specified at construction.
 
-## This article is not finished
+## This tutorial is not finished
