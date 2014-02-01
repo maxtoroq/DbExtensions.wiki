@@ -59,7 +59,7 @@ bool haveProducts = products.Any();
 
 ```sql
 SELECT (CASE WHEN EXISTS (
-        SELECT * FROM Products) THEN 1 ELSE 0 END)
+   SELECT * FROM Products) THEN 1 ELSE 0 END)
 ```
 
 Or, to find the number of products:
@@ -93,7 +93,7 @@ Product[] topFiveWithLeastStock = products
 ```sql
 SELECT TOP(@p0) *
 FROM (
-        SELECT * FROM Products) AS dbex_set2
+   SELECT * FROM Products) AS dbex_set2
 ORDER BY UnitsInStock
 -- @p0: Input Int32 (Size = 0) [5]
 -- [-1] records affected.
@@ -104,7 +104,7 @@ ORDER BY UnitsInStock
 ```sql
 SELECT *
 FROM (
-        SELECT * FROM Products) AS dbex_set2
+   SELECT * FROM Products) AS dbex_set2
 ORDER BY UnitsInStock
 LIMIT @p0
 -- @p0: Input Int32 (Size = 0) [5]
