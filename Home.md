@@ -14,7 +14,7 @@
     * [3.8](http://dbextensions.sf.net/library/3.8/)
 
 ## Get involved
-- [Ask for help](http://sourceforge.net/p/dbextensions/discussion/)
+- [Ask for help](https://github.com/maxtoroq/DbExtensions/issues?labels=question&state=closed)
 - [Report an issue](https://github.com/maxtoroq/DbExtensions/issues)
 - [Roadmap](wiki/Roadmap)
 - [$ Donate](wiki/Donate)
