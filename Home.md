@@ -15,6 +15,6 @@
 
 ## Get involved
 - [Ask for help](https://github.com/maxtoroq/DbExtensions/issues?labels=question&state=closed)
-- [Report an issue](https://github.com/maxtoroq/DbExtensions/issues)
-- [Roadmap](wiki/Roadmap)
+- [Report an issue](https://github.com/maxtoroq/DbExtensions/issues?state=open)
+- [Roadmap](https://github.com/maxtoroq/DbExtensions/issues/milestones)
 - [$ Donate](wiki/Donate)
