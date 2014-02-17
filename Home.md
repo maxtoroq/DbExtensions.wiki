@@ -10,8 +10,6 @@
     * [4.2](http://dbextensions.sf.net/library/4.2/)
     * [4.1](http://dbextensions.sf.net/library/4.1/)
     * [4.0](http://dbextensions.sf.net/library/4.0/)
-    * [3.9](http://dbextensions.sf.net/library/3.9/)
-    * [3.8](http://dbextensions.sf.net/library/3.8/)
 
 ## Get involved
 - [Ask for help](https://github.com/maxtoroq/DbExtensions/issues?labels=question&state=closed)
