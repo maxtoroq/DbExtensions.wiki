@@ -1,1 +1,0 @@
-Please see the **vnext** milestone [here](https://github.com/maxtoroq/DbExtensions/issues/milestones).
