@@ -300,6 +300,8 @@ Entity Framework maps columns to properties based on the column aliases used.
 SqlBuilder is part of the DbExtensions library, which also supports automatic mapping based on column aliases, including many-to-one associations:
 
 ```csharp
+readonly Database db = new Database("name=Northwind");
+
 public IEnumerable<Product> GetProducts(int? categoryId) {
 
    var query = SQL
@@ -310,8 +312,7 @@ public IEnumerable<Product> GetProducts(int? categoryId) {
       .WHERE()
       ._If(categoryId.HasValue, "p.CategoryID = {0}", categoryId);
 
-   // this.connection is an instance of System.Data.Common.DbConnection
-   return this.connection.Map<Product>(query);      
+   return this.db.Map<Product>(query);      
 }
 ```
 
