@@ -11,10 +11,11 @@ SqlSet<Product> products = new SqlSet<Product>(new SqlBuilder("SELECT * FROM Pro
 
 SqlSet is constructed with a defining query, a database connection and optionally a result type. The above code uses the generic `SqlSet<TResult>`. There is also a non-generic `SqlSet` (inherited by `SqlSet<TResult>`) which is useful when you don't know the type you are mapping to until runtime, or when you don't need to execute and just want to build a query, and get back a `SqlBuilder` representation of it.
 
-An alternative way to create an instance is using the From extension method:
+An alternative way to create an instance is using the `Database.From` method:
 
 ```csharp
-SqlSet<Product> products = conn.From<Product>(new SqlBuilder("SELECT * FROM Products")); 
+var db = new Database("name=Northwind");
+SqlSet<Product> products = db.From<Product>("Products");
 ```
 
 What makes SqlSet very easy to use is its LINQ inspired API:
