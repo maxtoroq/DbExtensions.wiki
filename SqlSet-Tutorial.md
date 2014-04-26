@@ -74,7 +74,7 @@ int productCount = products.Count();
 ```sql
 SELECT COUNT(*)
 FROM (
-   SELECT * FROM Products) AS dbex_count
+   SELECT * FROM Products) dbex_set2
 ```
 
 SqlSet uses the defining query as a sub-expression in a new query that is created, depending of which method you call.
@@ -94,7 +94,7 @@ Product[] topFiveWithLeastStock = products
 ```sql
 SELECT TOP(@p0) *
 FROM (
-   SELECT * FROM Products) AS dbex_set2
+   SELECT * FROM Products) dbex_set2
 ORDER BY UnitsInStock
 -- @p0: Input Int32 (Size = 0) [5]
 -- [-1] records affected.
@@ -105,7 +105,7 @@ ORDER BY UnitsInStock
 ```sql
 SELECT *
 FROM (
-   SELECT * FROM Products) AS dbex_set2
+   SELECT * FROM Products) dbex_set2
 ORDER BY UnitsInStock
 LIMIT @p0
 -- @p0: Input Int32 (Size = 0) [5]
