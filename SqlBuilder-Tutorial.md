@@ -187,6 +187,8 @@ FROM Products
 WHERE CategoryID IN ({0}, {1}, {2})
 ```
 
+Note: If you use an array of a reference type and no other parameters you have to cast the array to `object`, e.g. `(object)new string[] { "a", "b", "c" }`. See [this thread](https://github.com/maxtoroq/DbExtensions/issues/21#issuecomment-38370185) for more info.
+
 ## Extending an existing query
 If there's a large portion of the query that is static, there's no need to convert everything to method calls, just pass it to the constructor and extend it from there:
 
