@@ -1,0 +1,1 @@
+This page has moved [here](http://maxtoroq.github.io/p/donate.html).
