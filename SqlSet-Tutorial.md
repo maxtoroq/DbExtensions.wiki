@@ -1,1 +1,1 @@
-This page has moved [here](https://github.com/maxtoroq/DbExtensions/blob/master/docs/SqlSet.md).
+This page has moved [here](http://maxtoroq.github.io/DbExtensions/docs/SqlSet.html).
